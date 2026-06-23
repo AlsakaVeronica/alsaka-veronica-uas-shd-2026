@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekologi Dalam Al-Qur'an - E-Book Lengkap</title>
+    <style>
+        /* Desain Dasar */
+        html {
+            scroll-behavior: smooth; /* Membuat efek meluncur mulus saat bab dipencet */
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #143224; /* Hijau gelap mewah */
+            color: #333;
+        }
+
+        /* Header Navigasi Tetap di Atas */
+        header {
+            background-color: #1b4332;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #d4af37;
+            letter-spacing: 1px;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        /* Desain Tombol Bab Utama */
+        .bab-btn {
+            background-color: #2d6a4f;
+            color: white;
+            padding: 10px 15px;
+            font-size: 13px;
+            font-weight: bold;
+            border: 1px solid #d4af37;
+            cursor: pointer;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .bab-btn:hover {
+            background-color: #d4af37;
+            color: #1b4332;
+        }
+
+        /* Kontainer Utama */
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        /* Tampilan Cover Buku */
+        .book-cover {
+            max-width: 600px;
+            width: 100%;
+            background: #1b4332;
+            color: #f4f6f4;
+            border: 10px double #d4af37;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            border-radius: 8px;
+            box-sizing: border-box;
+            margin-bottom: 50px;
+        }
+        .cover-verse {
+            font-size: 0.95rem;
+            color: #d4af37;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .cover-main-title {
+            font-size: 3.2rem;
+            font-weight: 900;
+            color: #d4af37;
+            margin: 5px 0;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .cover-sub-title {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin: 30px 0;
+            border-top: 1px solid rgba(212, 175, 55, 0.4);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+            padding: 15px 0;
+        }
+
+        /* Area Membaca Isi Buku */
+        .reader-area {
+            width: 100%;
+            max-width: 850px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        /* Gaya teks di dalam Bab */
+        h2 {
+            color: #1b4332;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        .sub-bab {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 25px;
+            color: #2d6a4f;
+        }
+        .arab {
+            font-family: 'Traditional Arabic', serif;
+            font-size: 1.5rem;
+            text-align: right;
+            direction: rtl;
+            background: #f4f6f4;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 15px 0;
+            line-height: 2.2;
+        }
+        .arti {
+            font-style: italic;
+            margin-bottom: 30px;
+            color: #444;
+            padding-left: 10px;
+            border-left: 3px solid #d4af37;
+        }
+        .info-box {
+            background: #e9f5ed;
+            padding: 20px;
+            border-left: 5px solid #1b4332;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header Navigasi Kontrol Menu -->
+<header>
+    <div class="logo">E-BOOK INTERAKTIF</div>
+    <div class="nav-menu">
+        <a href="#" class="bab-btn" style="background:#d4af37; color:#1b4332;">🔝 COVER</a>
+        <a href="#pengantar" class="bab-btn">PENGANTAR</a>
+        <a href="#bab1" class="bab-btn">BAB 1</a>
+        <a href="#bab2" class="bab-btn">BAB 2</a>
+        <a href="#bab3" class="bab-btn">BAB 3</a>
+        <a href="#bab4" class="bab-btn">BAB 4</a>
+        <a href="#bab5" class="bab-btn">BAB 5</a>
+    </div>
+</header>
+
+<div class="main-container">
+    
+    <!-- Tampilan Cover Utama -->
+    <div class="book-cover">
+        <div class="cover-verse">
+            “Dan tidak ada sesuatu pun melainkan bertasbih memuji-Nya” <br>— QS. Al-Isrā’: 44
+        </div>
+        <div class="cover-main-title">EKOLOGI</div>
+        <div style="font-size: 1.2rem; letter-spacing: 5px;">dalam</div>
+        <div class="cover-main-title">AL-QUR'AN</div>
+        <div class="cover-sub-title">Perspektif Ayat-Ayat Lingkungan dan Hadits Nabi</div>
+        <div style="margin-top: 40px; color: #d4af37;">
+            <strong>Tim Penulis:</strong><br>
+            <span style="color:#fff; font-size:1.1rem;">Muhammad Muttaqin</span>
+        </div>
+    </div>
+
+    <!-- Area Konten Buku (Semua Bab Berada di Sini) -->
+    <div class="reader-area">
+        
+        <!-- Bagian Kata Pengantar -->
+        <section id="pengantar">
+            <h2>KATA PENGANTAR & SINOPSIS</h2>
+            <div class="info-box">
+                <p>E-book “Ekologi dalam Al-Qur'an” hadir sebagai respons akademis terhadap krisis ekologis global yang dipandang bukan sekadar masalah teknis, melainkan krisis moral dan spiritual. Melalui karya ini, Al-Qur'an diposisikan sebagai kerangka etis untuk membangun kesadaran lingkungan yang berkelanjutan.</p>
+            </div>
+        </section>
+
+        <!-- BAB 1 -->
+        <section id="bab1">
+            <h2>BAB 1: Prinsip Dasar Etika Lingkungan dalam Islam</h2>
+            <div class="sub-bab">1. Prinsip Kepemimpinan dan Pertanggungjawaban Manusia</div>
+            <div class="arab">كُلُّكُمْ رَاعٍ وَمَسْئُولٌ عَنْ رَعِيَّتِهِ...</div>
+            <div class="arti"><b>Artinya:</b> "Every salah satu dari kalian adalah pemimpin dan bertanggung jawab atas apa yang dipimpinnya..." (HR. Bukhari).</div>
+
+            <div class="sub-bab">2. Larangan Menebang Pohon Tanpa Alasan Benar</div>
+            <div class="arab">مَنْ قَطَعَ سِدْرَةً صَوَّبَ اللَّهُ رَأْسَهُ فِي النَّارِ.</div>
+            <div class="arti"><b>Artinya:</b> "Barangsiapa menebang pohon bidara, maka Allah akan membenamkan kepalanya ke dalam neraka." (HR. Abu Daud).</div>
+        </section>
+
+        <!-- BAB 2 -->
+        <section id="bab2">
+            <h2>BAB 2: Etika Pemanfaatan Sumber Daya Alam</h2>
+            <div class="sub-bab">1. Air, Rumput, dan Api sebagai Hak Bersama</div>
+            <div class="arab">الْمُسْلِمُونَ شُرَكَاءُ فِي ثَلَاثٍ: فِي الْمَاءِ وَالْكَلَأِ وَالنَّارِ</div>
+            <div class="arti"><b>Artinya:</b> "Kaum muslimin berserikat dalam tiga hal: air, padang rumput, dan api." (HR. Ibnu Majah).</div>
+
+            <div class="sub-bab">2. Larangan Berlebihan (Israf) Meskipun Saat Wudu</div>
+            <div class="arab">أَفِي الْوُضُوءِ سَرَفٌ؟ قَالَ: نَعَمْ، وَإِنْ كُنْتَ عَلَى نَهْرٍ جَارٍ.</div>
+            <div class="arti"><b>Artinya:</b> "Apakah dalam wudu ada pemborosan?" Nabi menjawab: "Ya, meskipun kamu berada di sungai yang mengalir deras.".</div>
+        </section>
+
+        <!-- BAB 3 -->
+        <section id="bab3">
+            <h2>BAB 3: Kebersihan Lingkungan dan Iman</h2>
+            <div class="sub-bab">1. Larangan Buang Hajat di Tempat Umum</div>
+            <div class="arab">اتَّقُوا اللَّعَّانَيْنِ: الَّذِي يَتَخَلَّى فِي طَرِيقِ النَّاسِ أَوْ فِي ظِلِّهِمْ</div>
+            <div class="arti"><b>Artinya:</b> "Waspadalah terhadap dua perbuatan yang mendatangkan kutukan: buang hajat di jalan umum atau di tempat berteduh orang banyak." (HR. Muslim).</div>
+        </section>
+
+        <!-- BAB 4 -->
+        <section id="bab4">
+            <h2>BAB 4: Perlindungan Makhluk Hidup</h2>
+            <div class="sub-bab">1. Larangan Menyiksa Hewan (Kucing)</div>
+            <div class="arab">عُذِّبَتِ امْرَأَةٌ فِي هِرَّةٍ سَجَنَتْهَا حَتَّى مَاتَتْ فَدَخَلَتْ فِيهَا النَّارَ...</div>
+            <div class="arti"><b>Artinya:</b> "Seorang wanita diazab karena seekor kucing yang ia kurung hingga mati, maka wanita itu masuk neraka..." (HR. Muslim).</div>
+        </section>
+
+        <!-- BAB 5 -->
+        <section id="bab5">
+            <h2>BAB 5: Spirit Keberlanjutan Alam</h2>
+            <div class="sub-bab">1. Perintah Menanam Pohon Walau Kiamat Tiba</div>
+            <div class="arab">إِنْ قَامَتِ السَّاعَةُ وَفِي يَدِ أَحَدِكُمْ فَسِيلَةٌ... فَلْيَغْرِسْهَا.</div>
+            <div class="arti"><b>Artinya:</b> "Jika kiamat terjadi dan di tangan salah seorang dari kalian ada bibit pohon kurma, jika ia mampu menanamnya sebelum kiamat, maka tanamlah!".</div>
+            
+            <div class="sub-bab">2. Menanam sebagai Sedekah Ekologis Berkelanjutan</div>
+            <div class="arab">مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا إِلَّا كَانَ مَا أُكِلَ مِنْهُ لَهُ صَدَقَةً</div>
+            <div class="arti"><b>Artinya:</b> "Tidaklah seorang muslim menanam tanaman melainkan apa yang dimakan dari tanaman itu menjadi sedekah baginya." (HR. Muslim).</div>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>
